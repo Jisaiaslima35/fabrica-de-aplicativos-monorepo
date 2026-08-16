@@ -1,0 +1,109 @@
+# =====================================================
+# Radio Devocional 12 — Git Ignore
+# =====================================================
+# (Monorepo com 2 subsistemas: frontend/ e sala-api/)
+
+# Node.js
+**/node_modules/
+**/npm-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+**/.pnp/
+**/.pnp.js
+**/package-lock.json.bak
+
+# Python (Flask sala-api/)
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/*.so
+**/venv/
+**/.venv/
+**/env/
+**/.eggs/
+**/*.egg-info/
+**/.pytest_cache/
+**/.coverage
+**/htmlcov/
+**/instance/
+**/.webassets-cache
+
+# Build outputs
+**/dist/
+**/build/
+**/.vite/
+**/*.tsbuildinfo
+**/.next/
+**/.nuxt/
+
+# Environment files (CRÍTICO — nunca commitar secrets!)
+.env
+.env.*
+!**/.env.example
+.env.local
+.env.development
+.env.production
+.env.test
+!**/.env.example.bak
+
+# Secrets / credentials
+**/.secrets/
+hermes/secrets/
+/root/.hermes/secrets/
+*.pem
+*.key
+credentials*.json
+service-account*.json
+firebase-adminsdk*.json
+gcp-credentials*
+
+# Logs / runtime
+**/logs/
+**/*.log
+**/payment_server.log
+**/flask*.log
+**/crash.log
+**/*.pid
+
+# Audio cache / uploads (gerado em runtime)
+**/audio_cache/
+**/uploads/
+**/recordings/
+**/tmp/
+**/temp/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.backup
+
+# Studio caches
+**/.aistudio/
+**/.studio-cache/
+
+# Test / coverage
+**/coverage/
+**/.nyc_output/
+**/.cache/
+**/.parcel-cache/
+
+# Backups locais (não commitar)
+**/*.bak-*
+**/*.backup
+**/*.tar.gz
+**/*.old
+
+# Provisioning deploy logs
+deploy.log
+crash.log
+
+# Supabase local
+**/.supabase/
+**/supabase/.branches
+**/supabase/.temp
